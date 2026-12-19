@@ -1,0 +1,14 @@
+{
+  "name": "session-summary",
+  "version": "1.0.0",
+  "description": "Ask \"where did I leave off?\" and get a recap of every Claude Code session you've had in the current folder: overall status, open items, and a dated summary per session.",
+  "skills": "./skills/",
+  "author": {
+    "name": "Seray Fırıncıoğulları",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "homepage": "https://github.com/serayfirinciogullari/session-summary",
+  "repository": "https://github.com/serayfirinciogullari/session-summary",
+  "license": "MIT",
+  "keywords": ["claude-code", "sessions", "summary", "recap", "productivity", "history"]
+}

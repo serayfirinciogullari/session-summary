@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "session-summary",
+  "description": "Recap every Claude Code session you've had in a folder: where you left off, what's done, what's still open.",
+  "owner": {
+    "name": "serayfirinciogullari",
+    "url": "https://github.com/serayfirinciogullari"
+  },
+  "plugins": [
+    {
+      "name": "session-summary",
+      "description": "Reads all Claude Code transcripts for the current folder and writes an overall status plus a dated per-session summary.",
+      "source": "./plugins/session-summary",
+      "category": "productivity",
+      "tags": ["sessions", "summary", "recap", "history", "productivity"]
+    }
+  ]
+}
