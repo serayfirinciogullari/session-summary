@@ -13,7 +13,7 @@ Bu skill, bulunduğun klasördeki Claude Code oturumlarının **hepsini**, o an 
 
 ![session-summary demosu: tek soru, önceki iki Claude Code oturumunun özeti](docs/demo.gif)
 
-<sub>Gerçek bir çalıştırma: iki Claude Code oturumu küçük bir Pomodoro CLI yazdı, sonra yeni bir oturumda tek bir soru soruldu. Özet bu oturumların kayıtlarından yazıldı.</sub>
+<sub>Gerçek veriden hazırlandı: iki Claude Code oturumu küçük bir Pomodoro CLI yazdı, paketteki script bu oturumların kayıtlarını okudu ve Claude özeti bu skill'in adımlarını izleyerek yazdı.</sub>
 
 ---
 

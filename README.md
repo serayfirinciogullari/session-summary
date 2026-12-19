@@ -13,7 +13,7 @@ This skill reads **all** of your Claude Code transcripts for the folder you're i
 
 ![session-summary demo: one question, a recap of two earlier Claude Code sessions](docs/demo.gif)
 
-<sub>A real run: two Claude Code sessions built a small Pomodoro CLI, then one question in a new session. The summary is written from those transcripts.</sub>
+<sub>Built from real data: two Claude Code sessions wrote a small Pomodoro CLI, the bundled script read their transcripts, and Claude wrote the recap by following this skill.</sub>
 
 ---
 
