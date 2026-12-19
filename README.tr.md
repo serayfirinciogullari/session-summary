@@ -11,9 +11,9 @@ Bu skill, bulunduğun klasördeki Claude Code oturumlarının **hepsini**, o an 
 - **Genel durum:** proje ne, neler yapıldı, nerede kalındı, neler hâlâ açık
 - **Her oturumun tarihli özeti:** ne istendi, ne yapıldı, nasıl bitti
 
-![session-summary örnek çıktısı](docs/example.png)
+![session-summary demosu: tek soru, önceki iki Claude Code oturumunun özeti](docs/demo.gif)
 
-<sub>Örnek bir proje için çıktı. Gerçek özet senin kendi oturumlarından yazılır.</sub>
+<sub>Gerçek bir çalıştırma: iki Claude Code oturumu küçük bir Pomodoro CLI yazdı, sonra yeni bir oturumda tek bir soru soruldu. Özet bu oturumların kayıtlarından yazıldı.</sub>
 
 ---
 

@@ -11,9 +11,9 @@ This skill reads **all** of your Claude Code transcripts for the folder you're i
 - **Overall status:** what the project is, what's done, where you left off, what's still open
 - **A dated summary of every session:** what you asked, what was done, how it ended
 
-![Example output of session-summary](docs/example.png)
+![session-summary demo: one question, a recap of two earlier Claude Code sessions](docs/demo.gif)
 
-<sub>Example output for a sample project. The real one is written from your own sessions.</sub>
+<sub>A real run: two Claude Code sessions built a small Pomodoro CLI, then one question in a new session. The summary is written from those transcripts.</sub>
 
 ---
 
